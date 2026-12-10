@@ -1,4 +1,5 @@
 # DevConnect
+<<<<<<< HEAD
 
 > **Show your code. Share your journey. Build your network.**
 
@@ -30,3 +31,6 @@ Copy `server/.env.example` to `server/.env` to optionally configure:
 - `JWT_SECRET`
 - `CLOUDINARY_CLOUD_NAME`, `CLOUDINARY_API_KEY`, `CLOUDINARY_API_SECRET` (optional; falls back to local `server/uploads`)
 - `GITHUB_TOKEN` (optional; increases GitHub API rate limit)
+=======
+A full-stack social networking platform for developers.
+>>>>>>> b9e1c57306840441ff6d9e845875f6a4788fe6b5
